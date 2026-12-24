@@ -4,6 +4,38 @@
 
 当前版本：1.0.4
 
+## 界面
+
+下面是演示界面，主题为青玉。图中的待办、项目、电脑名和公告都是示例。
+
+收起后的细栏：
+
+![收起条](docs/screenshots/collapsed.png)
+
+待办：
+
+![待办](docs/screenshots/todos.png)
+
+日历：
+
+![日历](docs/screenshots/calendar.png)
+
+项目：
+
+![项目](docs/screenshots/projects.png)
+
+互传：
+
+![互传](docs/screenshots/transfer.png)
+
+公告：
+
+![公告](docs/screenshots/notice.png)
+
+设置：
+
+![设置](docs/screenshots/settings.png)
+
 ## 功能
 
 - 待办：添加事项，记录进度，可完成、终止、失败或暂停。超期后按天数变色。
